@@ -5,6 +5,7 @@ import { Typography } from '@toptal/picasso-typography'
 import { Container } from '@toptal/picasso-container'
 import { Close16 } from '@toptal/picasso-icons'
 import { ButtonCircular } from '@toptal/picasso-button'
+import { twMerge } from '@toptal/picasso-tailwind-merge'
 
 export interface Props extends BaseProps {
   /** Notification title */
@@ -27,6 +28,7 @@ export const ApplicationUpdateNotification = forwardRef<HTMLDivElement, Props>(
       onClose = () => {},
       actions = null,
       dismissable = false,
+      className,
       ...rest
     },
     ref
@@ -80,7 +82,10 @@ export const ApplicationUpdateNotification = forwardRef<HTMLDivElement, Props>(
     return (
       <div
         {...rest}
-        className='relative flex flex-wrap text-lg/[1.43] items-center rounded-md bg-blue-600 shadow-3 w-[27.5em] text-white p-[1.5em] overflow-hidden'
+        className={twMerge(
+          'relative flex flex-wrap text-lg/[1.43] items-center rounded-md bg-blue-600 shadow-3 w-[27.5em] text-white p-[1.5em] overflow-hidden',
+          className
+        )}
         ref={ref}
         role='alert'
       >
