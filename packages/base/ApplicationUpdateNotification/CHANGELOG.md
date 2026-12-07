@@ -1,5 +1,16 @@
 # @toptal/picasso-application-update-notification
 
+## 102.0.4
+
+### Patch Changes
+
+- [#5170](https://github.com/toptal/picasso/pull/5170) [`2e71119`](https://github.com/toptal/picasso/commit/2e71119494d273833b1eb30d141197ce7f173da9) Thanks [@sashuk](https://github.com/sashuk)!
+
+### ApplicationUpdateNotification
+
+- shrink to the width of the notification stack on screens narrower than the notification, so it no longer runs off a phone screen and hides the dismiss button
+- apply the `className` prop to the notification; it was accepted but ignored. A class that conflicts with a default one, such as a width, replaces it
+
 ## 102.0.3
 
 ### Patch Changes
