@@ -19,6 +19,25 @@ describe('ApplicationUpdateNotification', () => {
     expect(container).toMatchSnapshot()
   })
 
+  describe('when className is passed', () => {
+    it('applies it to the notification', () => {
+      renderApplicationUpdateNotification({ className: 'custom-class' })
+
+      expect(screen.getByRole('alert')).toHaveClass('custom-class')
+    })
+  })
+
+  describe('when className sets a width', () => {
+    it('replaces the default width', () => {
+      renderApplicationUpdateNotification({ className: 'w-full' })
+
+      const notification = screen.getByRole('alert')
+
+      expect(notification).toHaveClass('w-full')
+      expect(notification).not.toHaveClass('w-[27.5em]')
+    })
+  })
+
   describe('when the onClose callback is defined', () => {
     it('calls the corresponding callback on the dismiss button', () => {
       const onCloseMock = jest.fn()
