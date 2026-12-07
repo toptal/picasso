@@ -80,7 +80,7 @@ export const ApplicationUpdateNotification = forwardRef<HTMLDivElement, Props>(
     return (
       <div
         {...rest}
-        className='relative flex flex-wrap text-lg/[1.43] items-center rounded-md bg-blue-600 shadow-3 w-[27.5em] text-white p-[1.5em] overflow-hidden'
+        className='relative flex flex-wrap text-lg/[1.43] items-center rounded-md bg-blue-600 shadow-3 w-[27.5em] max-w-full text-white p-[1.5em] overflow-hidden'
         ref={ref}
         role='alert'
       >
