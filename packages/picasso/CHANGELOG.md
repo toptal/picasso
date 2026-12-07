@@ -1,5 +1,12 @@
 # Change Log
 
+## 102.0.8
+
+### Patch Changes
+
+- Updated dependencies [[`2e71119`](https://github.com/toptal/picasso/commit/2e71119494d273833b1eb30d141197ce7f173da9)]:
+  - @toptal/picasso-application-update-notification@102.0.4
+
 ## 102.0.7
 
 ### Patch Changes
