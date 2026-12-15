@@ -1,5 +1,15 @@
 # @toptal/picasso-rich-text-editor
 
+## 102.0.6
+
+### Patch Changes
+
+- [#5174](https://github.com/toptal/picasso/pull/5174) [`b7638d1`](https://github.com/toptal/picasso/commit/b7638d1e678685d180562b55c7a3af40aafc06b4) Thanks [@azebich](https://github.com/azebich)!
+
+### RichText
+
+- fix lost classes and a crash on inline styles in React 19 production builds
+
 ## 102.0.5
 
 ### Patch Changes

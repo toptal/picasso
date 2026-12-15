@@ -1,5 +1,12 @@
 # Change Log
 
+## 102.0.9
+
+### Patch Changes
+
+- Updated dependencies [[`b7638d1`](https://github.com/toptal/picasso/commit/b7638d1e678685d180562b55c7a3af40aafc06b4)]:
+  - @toptal/picasso-rich-text-editor@102.0.6
+
 ## 102.0.8
 
 ### Patch Changes
