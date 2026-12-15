@@ -4,4 +4,4 @@
 
 ### RichText
 
-- fix lost classes and inline styles in React 19 production builds
+- fix lost classes and a crash on inline styles in React 19 production builds
