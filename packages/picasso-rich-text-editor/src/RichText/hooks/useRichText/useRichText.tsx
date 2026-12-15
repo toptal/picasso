@@ -92,6 +92,18 @@ const componentMap: Record<string, FC> = {
   pre: CodeBlock,
 } as const
 
+// `hast-to-hyperscript` detects React by `_owner` or `_store` on `h('div')`.
+// React 19 production elements have neither, so add one to that probe
+const createReactElement = (
+  name: string,
+  attributes?: Record<string, unknown>,
+  children?: ReactNode[]
+): ReactElement => {
+  const element = createElement(name, attributes, children)
+
+  return attributes ? element : Object.assign({ _owner: null }, element)
+}
+
 const picassoMapper = (child: ReactNode): ReactNode => {
   if (!isValidElement<{ children?: ReactNode[] }>(child)) {
     return child
@@ -114,7 +126,7 @@ const useRichText = (value: ASTType): ReactNode[] | ReactNode => {
     }
 
     const isSingleChild = astChildren.length === 1
-    const reactElement = toH(createElement, value) as ReactElement<{
+    const reactElement = toH(createReactElement, value) as ReactElement<{
       children: ReactNode[]
     }>
 
