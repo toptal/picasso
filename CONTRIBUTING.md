@@ -53,8 +53,6 @@ We try to have everything inside `Picasso` synced with latest design proposal ca
 
 - Make sure tests pass by running `pnpm test`
 
-- You can also use `@toptal-anvil ping reviewers` to ping the reviewers back to get their approvals after resolving the stated issues
-
 ### Your first contribution
 
 In following section we would like to describe some key pain points of creating your first PR to the `Picasso` repository.
