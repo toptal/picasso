@@ -125,7 +125,7 @@
     "@toptal/davinci-code": "^3.0.0",
     "@toptal/davinci-engine": "^15.0.0",
     "@toptal/davinci-qa": "^19.1.0",
-    "@toptal/davinci-syntax": "^25.0.0",
+    "@toptal/davinci-syntax": "25.1.1-alpha-pf-3316-react-hooks-plugin-7-5455753a.3",
     "@toptal/picasso": "workspace:*",
     "@toptal/picasso-accordion": "workspace:*",
     "@toptal/picasso-account-select": "workspace:*",
