@@ -15,6 +15,7 @@ overrides:
   '@types/unist': 3.0.0
   ansi-regex: ^5.0.1
   axios: 1.12.0
+  eslint-plugin-react-hooks>zod-validation-error: ^4.0.0
   find-babel-config>json5: '1'
   glob-parent: ^6.0.2
   js-yaml: ^3.13.1
@@ -17800,6 +17801,12 @@ packages:
     peerDependencies:
       zod: ^3.24.4
 
+  zod-validation-error@4.0.2:
+    resolution: {integrity: sha512-Q6/nZLe6jxuU80qb/4uJ4t5v2VEZ44lzQjPDhYJNztRQ4wyWc6VF3D3Kb/fAuPetZQnhS3hnajCf9CsWesghLQ==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      zod: ^3.25.0 || ^4.0.0
+
   zod@3.25.58:
     resolution: {integrity: sha512-DVLmMQzSZwNYzQoMaM3MQWnxr2eq+AtM9Hx3w1/Yl0pH8sLTSjN4jGP7w6f7uand6Hw44tsnSu1hz1AOA6qI2Q==}
 
@@ -26954,7 +26961,7 @@ snapshots:
       eslint: 8.57.1
       hermes-parser: 0.25.1
       zod: 3.25.58
-      zod-validation-error: 3.5.4(zod@3.25.58)
+      zod-validation-error: 4.0.2(zod@3.25.58)
     transitivePeerDependencies:
       - supports-color
 
@@ -36247,6 +36254,10 @@ snapshots:
       readable-stream: 4.7.0
 
   zod-validation-error@3.5.4(zod@3.25.58):
+    dependencies:
+      zod: 3.25.58
+
+  zod-validation-error@4.0.2(zod@3.25.58):
     dependencies:
       zod: 3.25.58
 
