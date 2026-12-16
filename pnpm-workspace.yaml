@@ -37,7 +37,6 @@ overrides:
   '@types/unist': '3.0.0'
   ansi-regex: '^5.0.1'
   axios: '1.12.0'
-  'eslint-plugin-react-hooks>zod-validation-error': '^4.0.0'
   'find-babel-config>json5': '1'
   glob-parent: '^6.0.2'
   js-yaml: '^3.13.1'
