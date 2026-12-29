@@ -24,7 +24,7 @@ export interface Props extends BaseProps {
   anchor?: AnchorType
   /** Drawer content */
   children: ReactNode
-  /** Disable the portal behavior. The children stay within it's parent DOM hierarchy. */
+  /** Disable the portal behavior. The children stay within their parent DOM hierarchy. */
   disablePortal?: boolean
   /** Specify if the drawer is opened or not */
   open: boolean

@@ -21,7 +21,7 @@ export interface Props
   extends StandardProps,
     TextLabelProps,
     FormControlLabelAttributesType {
-  /** A control element. For instance, it can be be a Radio or a Checkbox */
+  /** A control element. For instance, it can be a Radio or a Checkbox */
   control: ReactElement<{ disabled?: boolean }>
   /** The text to be used in an enclosing label element */
   label?: ReactNode

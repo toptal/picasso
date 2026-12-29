@@ -50,7 +50,7 @@ interface InternalProps
   disableAutoFocus?: boolean
   /** Disable close on generic close events */
   disableAutoClose?: boolean
-  /** Disable the portal behavior. The children stay within it's parent DOM hierarchy. */
+  /** Disable the portal behavior. The children stay within their parent DOM hierarchy. */
   disablePortal?: boolean
   popperOptions?: PopperOptions
   popperProps?: HTMLAttributes<HTMLDivElement>

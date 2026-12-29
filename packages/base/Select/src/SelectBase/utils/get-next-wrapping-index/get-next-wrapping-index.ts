@@ -1,5 +1,5 @@
 /**
- * Returns the new index in the list, in a circular way. If next value is out of bonds from the total,
+ * Returns the new index in the list, in a circular way. If next value is out of bounds from the total,
  * it will wrap to either 0 or itemCount - 1.
  *
  * @param {number} moveAmount Number of positions to move. Negative to move backwards, positive forwards.

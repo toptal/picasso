@@ -31,7 +31,7 @@ export interface Props extends BaseProps {
   - **off** will never display
   */
   tooltip?: 'on' | 'auto' | 'off'
-  /** The format function the value tooltip's value. */
+  /** The format function for the value tooltip's value. */
   tooltipFormat?: string | ((value: number, index: number) => React.ReactNode)
   /** Callback invoked when slider changes its state. */
   onChange?: (

@@ -40,7 +40,7 @@ page
   .addComponentDocs({
     component: TagCheckable,
     name: 'Tag.Checkable',
-    description: 'Used when you need toggable Tag',
+    description: 'Used when you need toggleable Tag',
   })
 
 page

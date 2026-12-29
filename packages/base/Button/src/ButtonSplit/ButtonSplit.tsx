@@ -27,7 +27,7 @@ export interface Props
   size?: ButtonProps['size']
   /** The variant to use */
   variant?: 'primary' | 'secondary'
-  /** Is component disaled or not */
+  /** Is component disabled or not */
   disabled?: boolean
   // Internal props
   menuButtonProps?: Omit<ButtonProps, 'children'>

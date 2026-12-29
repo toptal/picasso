@@ -2,7 +2,7 @@
 
 ## Imports
 
-We do have pretty complex imports connections configured inside Picasso packages. We use Lerna to link and mange modules inside Picasso.
+We do have pretty complex imports connections configured inside Picasso packages. We use Lerna to link and manage modules inside Picasso.
 
 - */packages/{package}/tsconfig.build.json*
 

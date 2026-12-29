@@ -36,7 +36,7 @@ export interface Props extends BaseProps {
   children: ReactNode
   /** The id of the input element */
   id?: string
-  /** A control element. For instance, it can be be a Radio or a Checkbox */
+  /** A control element. For instance, it can be a Radio or a Checkbox */
   control: ReactElement<
     Partial<Pick<Props, 'id' | 'checked' | 'value' | 'onChange' | 'disabled'>>
   >

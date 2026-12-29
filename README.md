@@ -45,7 +45,7 @@ In order to run storybook you need to execute `pnpm start` which will spin up st
 1. Go to https://happo.io/a/675/account (`toptal-picasso` account)
 2. Set environment variable `HAPPO_API_KEY` same as API key (`export HAPPO_API_KEY=...` in Unix)
 3. Set environment variable `HAPPO_API_SECRET` same as API secret (`export HAPPO_API_SECRET=...` in Unix)
-4. Run `pnpm happo (run|debug|compare|…)` depending on you goals
+4. Run `pnpm happo (run|debug|compare|…)` depending on your goals
 
 For example, in order to compare two commits (`abc123` and `def456`), follow the steps below
 
