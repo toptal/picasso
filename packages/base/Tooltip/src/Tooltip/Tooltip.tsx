@@ -128,19 +128,19 @@ export interface Props
   onClose?: (event: ChangeEvent<{}>) => void
   /** Whether user can interact with tooltip content */
   interactive?: boolean
-  /** Programatically control tooltip's visibility */
+  /** Programmatically control tooltip's visibility */
   open?: boolean
   /** Disables all listener */
   disableListeners?: boolean
   /** Allows tooltip to change its placement when it overflows */
   preventOverflow?: boolean
-  /** Disable the portal behavior. The children stay within it's parent */
+  /** Disable the portal behavior. The children stay within their parent */
   disablePortal?: boolean
   /** A delay in showing the tooltip */
   delay?: DelayType
   /** Show a compact tooltip */
   compact?: boolean
-  /** If `true`, the tooltip follow the cursor over the wrapped element. This prop exists in material-ui@5+ */
+  /** If `true`, the tooltip follows the cursor over the wrapped element. This prop exists in material-ui@5+ */
   followCursor?: boolean
   /** Max width of a tooltip */
   maxWidth?: MaxWidthType

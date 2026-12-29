@@ -17,7 +17,7 @@ export interface Props extends BaseProps {
   size?: SizeType
   /** Max count to show. By default 9 for small size, 99 for other sizes */
   max?: number
-  /** The badged will be overlaid on it's children */
+  /** The badge will be overlaid on its children */
   children?: ReactNode
 }
 

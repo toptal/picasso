@@ -35,7 +35,7 @@ import { ValidationErrors } from '../ValidationErrors'
 type ValueEditorComponentProps = ComponentType<DefaultValueEditorProps>
 
 type Props = {
-  /** Defines array of fields to build a query. Each filed is an object with a list of properties. */
+  /** Defines array of fields to build a query. Each field is an object with a list of properties. */
   fields: Field[]
   /** Defines a set of rules which will be used to fetch data, a combinator and a query id. */
   query: RuleGroupTypeAny

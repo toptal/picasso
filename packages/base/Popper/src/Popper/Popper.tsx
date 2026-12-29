@@ -53,7 +53,7 @@ export interface Props extends BaseProps {
   children?: ReactNode
   /** if true, the popper is visible */
   open?: boolean
-  /** Disable the portal behavior. The children stay within it's parent DOM hierarchy */
+  /** Disable the portal behavior. The children stay within their parent DOM hierarchy */
   disablePortal?: boolean
   /** Popper placement */
   placement?: PopperPlacementType

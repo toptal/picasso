@@ -134,6 +134,6 @@ Documentation and demos are available at [picasso.toptal.net](https://picasso.to
 
 ### Decisions
 
-Our decisons are documented at [GitHub](https://github.com/toptal/picasso/tree/master/docs)
+Our decisions are documented at [GitHub](https://github.com/toptal/picasso/tree/master/docs)
 
 ---

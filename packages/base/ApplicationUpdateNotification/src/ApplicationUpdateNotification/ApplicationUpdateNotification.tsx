@@ -10,7 +10,7 @@ import { twMerge } from '@toptal/picasso-tailwind-merge'
 export interface Props extends BaseProps {
   /** Notification title */
   title?: ReactNode
-  /** Notification decription text */
+  /** Notification description text */
   description?: ReactNode
   /** Actions to be rendered */
   actions?: (onClose?: () => void) => ReactNode

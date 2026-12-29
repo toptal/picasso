@@ -10,7 +10,7 @@ spacingsPage
   .addTextSection(
     `
 This tutorials describes how to create simple card component using [\`Container\`](..?path=/story/layout-container--container) component from Picasso. 
-We will focus on explaning inner and outer spacings and stacking of components using flexbox.
+We will focus on explaining inner and outer spacings and stacking of components using flexbox.
 Card will render info about job position opening and will show status of filling the position
 with list of candidates in a pipeline.
 

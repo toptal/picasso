@@ -82,7 +82,7 @@ tutorialChapter
   .addTextSection(
     `
 To add the sidebar menu we will be using [\`Sidebar\`](..?path=/story/components-sidebar--sidebar) component,
-which is a part of Picasso librabry. It should fill all available height of the left column.
+which is a part of Picasso library. It should fill all available height of the left column.
   `,
     {
       title: 'Third step: Sidebar menu'

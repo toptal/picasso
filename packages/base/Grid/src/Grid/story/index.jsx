@@ -7,7 +7,7 @@ const page = PicassoBook.section('Layout').createPage(
   `
     The layout element which is providing grid container functionality. 
     The grid is built on top of flexbox functionality and the layout can 
-    be adjusted using the flexbox technics. The grid is a wrapper for the 
+    be adjusted using the flexbox techniques. The grid is a wrapper for the 
     GridItem components.
 
     ${PicassoBook.createSourceLink(__filename)}

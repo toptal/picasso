@@ -8,7 +8,7 @@ _facade_ - a pattern that assumes one react component available for the consumer
 
 _content props_ - props that provide content for the component
 
-_universal component_ - a component that suppports both _compound_ and regular way of usage
+_universal component_ - a component that supports both _compound_ and regular way of usage
 
 ## Principles
 

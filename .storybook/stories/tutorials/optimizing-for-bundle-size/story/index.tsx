@@ -16,7 +16,7 @@ This means that some of the components are compound components.
 Compound components are components that are grouped together and share a common context.
 Importing a compound component will import all of its children.
 
-For example, using the compound \`<Form.Input/>\` will import \`<Form/>\` and consequently all of it's children (\`<Form.Select/>\`, \`<Form.Checkbox/>\`, etc.), even if you don't use them.
+For example, using the compound \`<Form.Input/>\` will import \`<Form/>\` and consequently all of its children (\`<Form.Select/>\`, \`<Form.Checkbox/>\`, etc.), even if you don't use them.
 This is a even a greater problem for components that have many children, like \`<Form/>\`.
 For this reason, importing compound components should be avoided, instead import the children directly.
 

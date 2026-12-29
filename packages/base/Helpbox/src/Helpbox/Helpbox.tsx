@@ -10,7 +10,7 @@ import { twMerge } from '@toptal/picasso-tailwind-merge'
 import HelpboxContext from './HelpboxContext'
 
 export interface Props extends BaseProps, HTMLAttributes<HTMLDivElement> {
-  /** Children components (`Helpbox.Title`, `Helpbox.Content`, `Hdlpbox.Actions`) */
+  /** Children components (`Helpbox.Title`, `Helpbox.Content`, `Helpbox.Actions`) */
   children: ReactNode
   /** Color variant of Helpbox */
   variant?: ContainerVariantType
